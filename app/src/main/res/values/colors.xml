@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jelajahin_blue_dark">#12488F</color>
+    <color name="jelajahin_blue">#1656A6</color>
+    <color name="jelajahin_blue_light">#EBF3FE</color>
+    <color name="jelajahin_orange">#F97316</color>
+    <color name="bg_surface">#F4F7FB</color>
+    <color name="card_white">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+</resources>
